@@ -26,7 +26,7 @@ Unfortunately you can't just import the project into IntelliJ, because there are
 
 `git clone https://github.com/thombergs/budgeteer`
 
-2. Import the folder as a Gradle project in IntelliJ
+2. Import the folder as a Gradle project in IntelliJ. Make sure to select `Use default gradle wrapper` instead of a local distribution.
 
 3. Download the Lombok plugin for IntelliJ
 
