@@ -18,15 +18,11 @@ You can execute the tests simply by running the appropriate Gradle task
 
 # Working with the Budgeteer in IntelliJ IDEA
 
-Unfortunately you can't just import the project into IntelliJ, because there are some classes that have to be auto generated. If you want to use the project, you have to use the appropriate gradle tasks.
-
-## Run the Budgeteer
-
 1. Clone the repository
 
 `git clone https://github.com/thombergs/budgeteer`
 
-2. Import the folder as a Gradle project in IntelliJ. Make sure to select `Use default gradle wrapper` instead of a local distribution.
+2. You can simply import the Budgeteer as a Gradle project. Make sure to select `Use default gradle wrapper` instead of a local distribution. Also check the `Delegate IDE build/run actions to gradle` checkbox in `File -> Settings -> Build, Execution, Deployment -> Build Tools -> Gradle -> Runner`.
 
 3. Download the Lombok plugin for IntelliJ
 
