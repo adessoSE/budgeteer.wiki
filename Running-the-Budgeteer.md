@@ -10,7 +10,7 @@
 
 3. Go to `localhost:8080` in your browser
 
-## Run the tests
+### Run the tests
 
 You can execute the tests simply by running the appropriate Gradle task
 
@@ -38,7 +38,7 @@ You can execute the tests simply by running the appropriate Gradle task
 
 6. Go to `localhost:8080` in your browser
 
-## Run the tests
+### Run the tests
 
 You can run all tests by using the Gradle task at `budgeteer-> verification -> test`.
 
@@ -48,7 +48,23 @@ If you want to run the tests from the Project View or run individual tests, you 
 
 # Working with the Budgeteer in Eclipse
 
-TODO
+1. Clone the repository
+
+`git clone https://github.com/thombergs/budgeteer`
+
+2.Import the Budgeteer as a gradle project.
+
+3.Get Lombok - https://projectlombok.org/download - It will automatically find your Eclipse installation and install itself.
+
+4.Tell gradle to use JDK instead of JRE - Right click on the gradle install task and press `Open Gradle Run Configuartions` -> set Java Home to your JDK installation. 
+
+5.Run the `application -> bootRun` task.
+
+6. Go to `localhost:8080` in your browser
+
+### Run the tests
+
+You can run the tests using the gradle test task.
 
 # Running the budgeteer with HSQLDB:
 
@@ -60,7 +76,7 @@ TODO
 
 4. Now, when running the budgeteer with `bootRun` it will use HSQLDB.
 
-## Configuration for HSQLDB:
+### Configuration for HSQLDB:
 
 After downloading and extracting the latest version of HSQLDB, you will find that it contains a `bin` folder.
 Open the file `runServer.bat` and replace the existing text with the following:
