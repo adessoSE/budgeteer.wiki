@@ -2,7 +2,7 @@
 
 1. Clone the repository
 
-`git clone https://github.com/thombergs/budgeteer`
+`git clone https://github.com/adessoAG/budgeteer`
 
 2. Execute the Gradle task to run the Budgeteer 
 
@@ -20,7 +20,7 @@ You can execute the tests simply by running the appropriate Gradle task
 
 1. Clone the repository
 
-`git clone https://github.com/thombergs/budgeteer`
+`git clone https://github.com/adessoAG/budgeteer`
 
 2. You can simply import the Budgeteer as a Gradle project. Make sure to select `Use default gradle wrapper` instead of a local distribution. Also check the `Delegate IDE build/run actions to gradle` checkbox in `File -> Settings -> Build, Execution, Deployment -> Build Tools -> Gradle -> Runner`.
 
@@ -50,7 +50,7 @@ If you want to run the tests from the Project View or run individual tests, you 
 
 1. Clone the repository
 
-`git clone https://github.com/thombergs/budgeteer`
+`git clone https://github.com/adessoAG/budgeteer`
 
 2.Import the Budgeteer as a gradle project.
 
