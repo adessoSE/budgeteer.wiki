@@ -70,9 +70,14 @@ Now all messages to the mail server can be received via Outlook 2013.
 
 Configure the _application.properties_ in _budgeteer-web-interface_ as follows:
 
+- budgeteer.mail.activate=true
 - spring.mail.host=localhost
 - spring.mail.port=25
 - spring.mail.username=noreply@budgeteer.local
 - spring.mail.password=PASSWORD FROM noreply@budgeteer.local
 - spring.mail.properties.mail.smtp.auth=true
 - spring.mail.properties.mail.smtp.starttls.enable=true
+
+## Deactivating mail functions
+
+To deactivate the mail functions, **budgeteer.mail.activate=false** can be set. Then no mail server is needed anymore, because no more mails are sent, but you still have to, for example, enter a mail address when registering.
