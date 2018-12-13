@@ -25,7 +25,7 @@ Afterwards the Admin Page opens.
 6. Now you're in the Master realm. You can now create a new realm. Simply hover over Master and a button "Add Realm" should appear.
 Name your new realm `demo`, which is the default name for the budgeteer realm.
 
-7. To use Keycloak for Budgeteer, you have to create a Budgeteer client. The sidebar has the button "Clients", simply click on "Clients" and then "Create". The default "Client ID" for Budgeteer is budgeteer.
+7. To use Keycloak for Budgeteer, you have to create a Budgeteer client. The sidebar has the button "Clients", simply click on "Clients" and then on "Create". The default "Client ID" for Budgeteer is `budgeteer`.
 Set "Access Type" to "confidential" and type in a "Valid Redirect URL". Budgeteer has the default http://localhost:8080/* URL.
 Click on "Save" at the bottom of the site.
 
@@ -36,9 +36,9 @@ Go to the application.properties inside the budgeteer-web-interface subproject a
 
 10. Remove or comment out the line containing the `spring.autoconfigure.exclude` property.
 
-11. In the Keycloak admin console, go to "Realm Settings", open the "Login" tab and enable "User registration". Now you can either create a new User on the "Login Page" or create one as an admin with the admin console.
+11. In the Keycloak admin console, go to "Realm Settings", open the "Login" tab and enable "User registration". Now you can either create a new User on the Login Page or create one as an admin with the admin console.
 
-12. Now we head to "Roles" , add a new role called "user" and add it to the "Realm Default Roles". Now every user created on the Login Page or created by an admin has the default role "user".
+12. Now we head to "Roles" , add a new role called "user" and add it to the Realm "Default Roles". Now every user created on the Login Page or created by an admin has the default role "user".
 
 13. At the end we close Keycloak and launch it again:
 
@@ -51,6 +51,4 @@ Windows
 `> .\standalone.bat -Djboss.socket.binding.port-offset=100`
 
 Now Keycloak has the [http://localhost:8180/](http://localhost:8180/) address.
-Launch your Database and afterwards Budgeteer.
-
-And don't forget to have FUN!
+Launch your Database and afterwards the Budgeteer.
